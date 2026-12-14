@@ -1,0 +1,6 @@
+__pycache__/
+work/
+bin/
+obj/
+*.dat
+*.kortmp
